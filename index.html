@@ -35,27 +35,28 @@
             display: block;
         }
 
-        /* Container dos botões sobrepostos */
+        /* Container dos botões sobrepostos com ajuste fino */
         .buttons-overlay {
             position: absolute;
-            bottom: 2.2%;
-            left: 15.5%;
-            width: 69%;
-            height: 22.5%;
+            bottom: 2.1%;
+            left: 14%;
+            width: 72%;
+            height: 22.8%;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
         }
 
-        /* Estilo transparente de cada botão */
+        /* Área do botão com cantos arredondados equivalentes à moldura */
         .btn-overlay {
             width: 100%;
-            height: 28%;
+            height: 29.5%;
             display: block;
-            border-radius: 18px;
+            border-radius: 22px;
             text-decoration: none;
         }
 
+        /* Feedback visual ao clicar (brilho amarelo suave) */
         .btn-overlay:active {
             background: rgba(255, 215, 0, 0.25);
         }
@@ -64,10 +65,8 @@
 <body>
 
     <div class="card-wrapper">
-        <!-- Imagem do Personal como fundo -->
         <img src="foto.png" alt="Joel Personal Trainer" class="card-img">
 
-        <!-- Botões transparentes perfeitamente alinhados -->
         <div class="buttons-overlay">
             <!-- 1. WhatsApp -->
             <a href="https://wa.me/5512997557820" target="_blank" class="btn-overlay" title="WhatsApp"></a>
